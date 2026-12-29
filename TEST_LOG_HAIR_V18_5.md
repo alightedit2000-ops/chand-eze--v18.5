@@ -401,3 +401,27 @@ Sisa cacat yang masih terbuka (jujur):
   source v18.5 lengkap + README.md + TEST_LOG_HAIR_V18_5.md +
   CHANGED_FILES_V18_5.md + evidence/ (comparison, contact sheet,
   stills, close-up).
+
+## 11. Addendum — Rekonsiliasi publikasi (2026-12-29, 16:07 WIB)
+
+Addendum ini DITAMBAHKAN setelah §9 ditulis; teks §9 di atas TIDAK diubah.
+
+- Pernyataan §9 ("Tidak ada unggahan ke layanan apa pun. Folder GitHub
+  hanya disiapkan lokal") benar pada saat log ini ditulis (15:49 WIB).
+- Setelah itu, pada 15:54 WIB, 60 file teks v18.5 dipublikasikan ke repo
+  publik https://github.com/alightedit2000-ops/chand-eze--v18.5
+  (tanda hubung ganda; branch `main`, commit `4721ad9e`) — README,
+  TEST_LOG ini, CHANGED_FILES, source, dan dokumentasi. Verifikasi
+  tanpa login: SHA-256 file-file tersebut di `raw.githubusercontent.com`
+  sama persis dengan file lokal.
+- Yang pada 16:07 WIB BELUM ada di repo: folder `evidence/` (comparison,
+  contact sheet, 16 stills/close-up — HTTP 404), 12 JPG
+  `assets/katalog/`, file `work/` (`.blend`, counts, harness), dan ZIP
+  v18.5 (tidak ada Release; daftar release kosong). SHA-256 ZIP lokal
+  `d9a871dd0a60f8548394964634ca8ca572e705bba76cd1b3e7e6447ae2e7758f`
+  cocok dengan `CHANGED_FILES_V18_5.md`, tetapi belum ada salinan ZIP
+  yang dipublikasikan untuk dibandingkan.
+- Audit lengkapnya: `PUBLICATION_AUDIT_V18_5.md` (repo root dan
+  `evidence/`). Rencana berikutnya: `V18_6_PLAN.md`.
+- Tidak ada hasil pengujian, angka, atau verdict pada §1–§10 yang
+  diubah oleh addendum ini.
