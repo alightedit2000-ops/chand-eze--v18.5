@@ -1,0 +1,124 @@
+{
+  "judul": "Asal Mula: Kepala Ikan, Semut Rangrang & Lalat Buah Mangga (v15)",
+  "format_video": "shorts_9_16",
+  "fps": 60,
+  "audio_mode": "baked_in_engine",
+  "gaya_visual": "asal_mula_3d_diorama_stick_head",
+  "motion_profile": {
+    "easing": "ease-out",
+    "duration_sec": 0.4,
+    "overshoot": 0.06,
+    "anti_stiff": true,
+    "stagger_delay_sec": 0.1,
+    "crowd_density": "rame"
+  },
+  "character_costume_lock": {
+    "dimas": {
+      "label": "Dimas (Gaya Kisah Asal Mula)",
+      "rig_style": "round_white_head_stick_limbs",
+      "baju": "kemeja hijau tua #1b5e20 bermotif daun/V kecil berulang",
+      "tangan_kaki": "hitam tipis #121314",
+      "ekspresi_default": "netral",
+      "radius_m": 1.0
+    },
+    "juragan_sarmin": {
+      "label": "Juragan Sarmin (Gaya Kisah Asal Mula)",
+      "rig_style": "round_white_head_stick_limbs",
+      "baju": "kemeja bermotif gelap #4a3728 dengan aksen kontras",
+      "tangan_kaki": "hitam tipis #121314",
+      "ekspresi_default": "kesal",
+      "radius_m": 1.15
+    },
+    "tetangga": {
+      "label": "Tetangga (Gaya Kisah Asal Mula)",
+      "rig_style": "round_white_head_stick_limbs",
+      "baju": "kemeja motif kasual warna redup",
+      "tangan_kaki": "hitam tipis #121314",
+      "ekspresi_default": "kesal",
+      "radius_m": 1.0
+    }
+  },
+  "adegan": [
+    {
+      "mulai": 0.0,
+      "durasi": 8.0,
+      "shot_type": "prop_closeup_contrast",
+      "lokasi": "halaman_rumah_diorama",
+      "animasi_masuk": {
+        "tipe": "ease-out",
+        "durasi_sec": 0.4,
+        "overshoot": 0.06,
+        "stagger_sec": 0.1
+      },
+      "dialog": [
+        {
+          "mulai": 0.2,
+          "selesai": 7.6,
+          "nama": "Narator",
+          "teks": "Dimas menggantung kepala ikan di dahan pohon mangganya, dan tetangganya langsung menutup hidung sambil ngomel."
+        }
+      ],
+      "aktor": [
+        {
+          "nama": "dimas",
+          "enter_delay_sec": 0.0,
+          "state": "active",
+          "ekspresi": "netral",
+          "bicara": false,
+          "lip_sync": false,
+          "aksi": "gantung_kepala_ikan"
+        },
+        {
+          "nama": "tetangga",
+          "enter_delay_sec": 0.1,
+          "state": "active",
+          "ekspresi": "kesal",
+          "bicara": false,
+          "lip_sync": false,
+          "aksi": "tutup_hidung_mengomel"
+        },
+        {
+          "nama": "tetangga_2",
+          "enter_delay_sec": 0.2,
+          "state": "active",
+          "ekspresi": "kesal",
+          "bicara": false,
+          "lip_sync": false,
+          "aksi": "menunjuk_mengomel"
+        },
+        {
+          "nama": "tetangga_3",
+          "enter_delay_sec": 0.3,
+          "state": "active",
+          "ekspresi": "kesal",
+          "bicara": false,
+          "lip_sync": false,
+          "aksi": "tutup_hidung_mengomel"
+        }
+      ],
+      "properti_aktif": [
+        "pohon_mangga",
+        "kepala_ikan",
+        "keranjang_mangga",
+        "koloni_rangrang"
+      ],
+      "dunia_tak_terbatas": true,
+      "tekstur_tajam": {
+        "pbr": true,
+        "bump_map": true,
+        "roughness_map": true,
+        "anisotropy": 16
+      }
+    }
+  ],
+  "world_spec": {
+    "arena_mode": "unlimited_world",
+    "disable_arena_walls": true,
+    "ground_size_m": 2400,
+    "sky_dome_radius_m": 1600,
+    "horizon_fog_blend": true,
+    "texture_mode": "procedural_pbr_sharp",
+    "anisotropy": 16,
+    "disallow_flat_materials": true
+  }
+}

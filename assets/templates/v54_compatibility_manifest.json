@@ -1,0 +1,24 @@
+{
+  "renderer": "Chand Eze v18 Cinematic Blender",
+  "accepted_schema_prefix": "v5.4",
+  "fps": 60,
+  "render_mode": "3d_pbr_hd_only",
+  "fallback_to_2d": false,
+  "default_resolution": "1080x1920",
+  "aspect_ratio": "9:16",
+  "audio_mode": "external_ai_studio_sync",
+  "source_json_policy": "read_only_preserve_all_keys_and_dialogue_text",
+  "part_2_timeline_offset_sec": 125,
+  "audio_alignment_policy": "use_external_wav; use explicit audio map when source clips are grouped or out of script order",
+  "required_preserved_keys": [
+    "collision_policy",
+    "ground_lock",
+    "foot_lock",
+    "subtitle_safe_bottom_px",
+    "fade_out",
+    "render_pipeline_lock",
+    "sync_enforcement",
+    "material_and_physics_library",
+    "advanced_impact_environmental_physics"
+  ]
+}

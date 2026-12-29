@@ -1,0 +1,12 @@
+{
+  "note": "Map each source WAV phrase to its exact dialogue row. The analyzer only detects speech-like energy; it does not recognize words or speakers. Fill this map after listening to the WAV.",
+  "clips": [
+    {
+      "kode": "#01",
+      "file": "Generated Audio December 28, 2026 - 12_09AM.wav",
+      "wav_start_sec": 1.2,
+      "wav_end_sec": 4.8,
+      "timeline_start_sec": 125.0
+    }
+  ]
+}

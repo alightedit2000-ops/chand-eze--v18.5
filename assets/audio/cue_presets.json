@@ -1,0 +1,27 @@
+{
+  "bgm_presets": [
+    {
+      "mood": "kotak_musik",
+      "volume_db": -19,
+      "duck_under_vo": true
+    },
+    {
+      "mood": "warm_acoustic_piano",
+      "volume_db": -18,
+      "duck_under_vo": true
+    },
+    {
+      "mood": "epic_percussion_low",
+      "volume_db": -19,
+      "duck_under_vo": true
+    }
+  ],
+  "sfx_presets": [
+    "balik_halaman",
+    "lipat_karton",
+    "whoosh_dash",
+    "petir_kilat",
+    "benturan_berat",
+    "warm_chime"
+  ]
+}

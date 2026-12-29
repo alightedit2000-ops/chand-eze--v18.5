@@ -1,0 +1,55 @@
+{
+  "version": "2.0-homage-clean",
+  "disclaimer": "Arketipe homage/ciri khas non-IP. Bukan aset resmi berhak cipta atau foto artis asli.",
+  "fallback_asset": "assets/katalog/homage_brawler.jpg",
+  "items": [
+    {
+      "homage_tag": "crimson_cobalt_acrobat",
+      "file": "assets/katalog/homage_acrobat.jpg",
+      "palette": [
+        "crimson",
+        "cobalt_blue"
+      ]
+    },
+    {
+      "homage_tag": "tech_armor_vanguard",
+      "file": "assets/katalog/homage_armor.jpg",
+      "palette": [
+        "maroon",
+        "gold"
+      ]
+    },
+    {
+      "homage_tag": "myth_sky_sovereign",
+      "file": "assets/katalog/homage_myth_sky.jpg",
+      "palette": [
+        "storm_silver",
+        "gold_trim"
+      ]
+    },
+    {
+      "homage_tag": "spartan_war_colossus",
+      "file": "assets/katalog/homage_spartan.jpg",
+      "palette": [
+        "steel_grey",
+        "bronze"
+      ]
+    },
+    {
+      "homage_tag": "tokusatsu_color_ranger",
+      "file": "assets/katalog/homage_ranger.jpg",
+      "palette": [
+        "crimson",
+        "white"
+      ]
+    },
+    {
+      "homage_tag": "arena_brawler_titan",
+      "file": "assets/katalog/homage_brawler.jpg",
+      "palette": [
+        "navy",
+        "cyan_glow"
+      ]
+    }
+  ]
+}

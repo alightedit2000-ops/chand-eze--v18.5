@@ -1,0 +1,73 @@
+{
+  "id": "benturan_fallback_01",
+  "duration_sec": 4.0,
+  "action_intent": "benturan_tanpa_pukul_jatuh_sihir",
+  "fallback_used": [
+    "run_dash",
+    "lightning_flash",
+    "camera_cut",
+    "impact_sfx"
+  ],
+  "scenes": [
+    {
+      "shot": 1,
+      "t_start": 0.0,
+      "t_end": 1.3,
+      "camera": {
+        "type": "tracking_side",
+        "cut_next": "hard_cut"
+      },
+      "character": {
+        "action": "sprint_dash",
+        "ground_lock": true
+      },
+      "fx": [
+        "wind_streak"
+      ]
+    },
+    {
+      "shot": 2,
+      "t_start": 1.3,
+      "t_end": 1.6,
+      "camera": {
+        "type": "close_snap",
+        "shake_px": 8,
+        "cut_next": "hard_cut"
+      },
+      "fx": [
+        "lightning_flash_white"
+      ],
+      "sfx": [
+        {
+          "at": 1.3,
+          "type": "thunder_crack",
+          "db": -4
+        }
+      ]
+    },
+    {
+      "shot": 3,
+      "t_start": 1.6,
+      "t_end": 4.0,
+      "camera": {
+        "type": "wide_reframe",
+        "shake_decay": true
+      },
+      "character": {
+        "action": "brace_stance",
+        "ground_lock": true
+      },
+      "bgm": {
+        "duck_under_vo": true,
+        "volume_db": -19
+      },
+      "sfx": [
+        {
+          "at": 1.65,
+          "type": "heavy_impact_thud",
+          "db": -5
+        }
+      ]
+    }
+  ]
+}

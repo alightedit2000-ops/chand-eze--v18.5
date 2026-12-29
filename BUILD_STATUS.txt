@@ -1,0 +1,7 @@
+Chand Eze v18 package validation
+- Python syntax checks: passed
+- Engine v5.4 source JSON structural validation: passed (8 scenes, 36 dialogue rows, 7 characters, 60 FPS)
+- WAV inspection: passed (142.41 seconds, mono, 24 kHz)
+- Blender binary in package-building environment: unavailable
+- Full MP4 render: NOT performed in this environment
+- Runtime render requires Blender 3.6+ and FFmpeg on the target machine.

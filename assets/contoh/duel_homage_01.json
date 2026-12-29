@@ -1,0 +1,37 @@
+{
+  "id": "duel_homage_01",
+  "duration_sec": 4.5,
+  "fighter_a": {
+    "homage_tag": "tech_armor_vanguard",
+    "ref": "assets/katalog/karakter.jpg",
+    "ground_lock": true
+  },
+  "fighter_b": {
+    "homage_tag": "myth_sky_sovereign",
+    "ref": "assets/katalog/karakter.jpg",
+    "ground_lock": true
+  },
+  "duel_fallback": [
+    "sprint_dash",
+    "lightning_flash",
+    "hard_cut",
+    "impact_sfx"
+  ],
+  "sfx": [
+    {
+      "at": 0.2,
+      "jenis": "whoosh_dash",
+      "db": -8
+    },
+    {
+      "at": 1.3,
+      "jenis": "petir_kilat",
+      "db": -4
+    },
+    {
+      "at": 1.65,
+      "jenis": "benturan_berat",
+      "db": -5
+    }
+  ]
+}

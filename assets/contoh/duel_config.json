@@ -1,0 +1,28 @@
+{
+  "fighter_a": {
+    "homage_tag": "crimson_cobalt_acrobat",
+    "palette": [
+      "crimson",
+      "cobalt_blue"
+    ],
+    "gear_motif": "mask_and_wrist_lines",
+    "ref": "assets/katalog/karakter.jpg",
+    "ground_lock": true
+  },
+  "fighter_b": {
+    "homage_tag": "myth_sky_sovereign",
+    "palette": [
+      "storm_silver",
+      "gold_trim"
+    ],
+    "gear_motif": "cape_and_arc_crest",
+    "ref": "assets/katalog/karakter.jpg",
+    "ground_lock": true
+  },
+  "duel_fallback": [
+    "sprint_dash",
+    "lightning_flash",
+    "hard_cut",
+    "impact_sfx"
+  ]
+}

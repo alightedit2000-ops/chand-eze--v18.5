@@ -1,0 +1,25 @@
+{
+  "version": "18.4.0",
+  "characters": {
+    "dimas": {
+      "character_id": "dimas",
+      "system": "hybrid_hair_engine",
+      "style": "anime",
+      "texture_type": "2B",
+      "seed": 184201,
+      "strand_count": 1989,
+      "locked": true,
+      "root_hash": "ed3e581d9681538d2f943e1f215cd9ab9dba0d7e3f270ba96876e2884bff9ccf"
+    },
+    "dimas_seed2": {
+      "character_id": "dimas_seed2",
+      "system": "hybrid_hair_engine",
+      "style": "anime",
+      "texture_type": "2B",
+      "seed": 999331,
+      "strand_count": 1992,
+      "locked": true,
+      "root_hash": "00618addb439c3f6d99bcec957c68b094de52d3b24b3410c665debea0a8166e0"
+    }
+  }
+}

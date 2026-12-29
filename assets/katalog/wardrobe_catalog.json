@@ -1,0 +1,92 @@
+{
+  "version": "1.0",
+  "purpose": "Memilih bentuk pakaian yang beragam dan sesuai konteks cerita; bukan mengulang sweater sebagai default.",
+  "selection_rules": [
+    "Pilih pakaian berdasarkan lokasi, cuaca, pekerjaan, usia, budaya, dan aktivitas karakter.",
+    "Jangan gunakan model pakaian yang sama untuk semua karakter dalam satu adegan kecuali mereka memang memakai seragam.",
+    "Jaga kesinambungan: pakaian karakter tetap sama antaradegan dalam satu waktu cerita; ubah hanya jika ada pergantian kostum di naskah.",
+    "Jika naskah tidak menentukan pakaian, pilih variasi deterministik dari katalog dan hindari sweater sebagai pilihan otomatis.",
+    "Sebutkan jenis pakaian, warna, bahan, motif, lapisan, bawahan, alas kaki, dan aksesori yang relevan.",
+    "Hormati pakaian tradisional, agama, dan kebutuhan karakter bila disebutkan dalam cerita."
+  ],
+  "items": [
+    {
+      "id": "kaos",
+      "label": "Kaos",
+      "use": "santai, rumah, aktivitas harian",
+      "silhouette": "kaos sederhana lengan pendek"
+    },
+    {
+      "id": "kemeja",
+      "label": "Kemeja",
+      "use": "sekolah, kerja, acara rapi, kasual",
+      "silhouette": "kerah, plaket kancing, saku dada"
+    },
+    {
+      "id": "polo",
+      "label": "Polo",
+      "use": "kasual rapi, olahraga ringan",
+      "silhouette": "kerah polo dan plaket pendek"
+    },
+    {
+      "id": "jaket",
+      "label": "Jaket",
+      "use": "luar ruang, perjalanan, cuaca sejuk",
+      "silhouette": "panel jaket, bukaan depan, detail resleting"
+    },
+    {
+      "id": "hoodie",
+      "label": "Hoodie",
+      "use": "santai, cuaca dingin",
+      "silhouette": "hood belakang dan kantong depan"
+    },
+    {
+      "id": "blazer",
+      "label": "Blazer",
+      "use": "acara formal, presentasi, kantor",
+      "silhouette": "lapel dan kancing depan"
+    },
+    {
+      "id": "batik",
+      "label": "Batik",
+      "use": "acara resmi atau budaya Indonesia",
+      "silhouette": "kemeja berkerah dengan motif kain"
+    },
+    {
+      "id": "rompi",
+      "label": "Rompi",
+      "use": "petugas, pekerja lapangan, petualangan",
+      "silhouette": "panel rompi tanpa lengan dan kantong"
+    },
+    {
+      "id": "tunik",
+      "label": "Tunik",
+      "use": "busana santun kasual",
+      "silhouette": "atasan lebih panjang"
+    },
+    {
+      "id": "dress",
+      "label": "Dress",
+      "use": "acara kasual atau formal sesuai tokoh",
+      "silhouette": "atasan menyatu dengan rok melebar"
+    },
+    {
+      "id": "mantel",
+      "label": "Mantel",
+      "use": "cuaca dingin atau tampilan formal",
+      "silhouette": "lapisan luar panjang"
+    },
+    {
+      "id": "sweater",
+      "label": "Sweater",
+      "use": "cuaca sejuk",
+      "silhouette": "rajut dengan manset dan hem"
+    },
+    {
+      "id": "seragam",
+      "label": "Seragam",
+      "use": "sekolah, profesi, organisasi",
+      "silhouette": "mengikuti preset seragam dan aksesori"
+    }
+  ]
+}

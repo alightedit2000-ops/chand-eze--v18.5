@@ -1,0 +1,374 @@
+{
+  "source_wav": "/mnt/data/files/Generated Audio December 28, 2026 - 12_09AM.wav",
+  "sample_rate": 24000,
+  "duration_sec": 142.41,
+  "detection": "energy_only_not_asr_not_speaker_id",
+  "segments": [
+    {
+      "wav_start_sec": 0.0,
+      "wav_end_sec": 0.48,
+      "duration_sec": 0.48,
+      "mean_rms": 0.01295
+    },
+    {
+      "wav_start_sec": 1.2,
+      "wav_end_sec": 4.64,
+      "duration_sec": 3.44,
+      "mean_rms": 0.04179
+    },
+    {
+      "wav_start_sec": 5.44,
+      "wav_end_sec": 8.32,
+      "duration_sec": 2.88,
+      "mean_rms": 0.06473
+    },
+    {
+      "wav_start_sec": 9.12,
+      "wav_end_sec": 9.52,
+      "duration_sec": 0.4,
+      "mean_rms": 0.01553
+    },
+    {
+      "wav_start_sec": 10.24,
+      "wav_end_sec": 10.96,
+      "duration_sec": 0.72,
+      "mean_rms": 0.03775
+    },
+    {
+      "wav_start_sec": 11.36,
+      "wav_end_sec": 18.0,
+      "duration_sec": 6.64,
+      "mean_rms": 0.05032
+    },
+    {
+      "wav_start_sec": 18.72,
+      "wav_end_sec": 22.24,
+      "duration_sec": 3.52,
+      "mean_rms": 0.04486
+    },
+    {
+      "wav_start_sec": 22.56,
+      "wav_end_sec": 25.04,
+      "duration_sec": 2.48,
+      "mean_rms": 0.06549
+    },
+    {
+      "wav_start_sec": 25.76,
+      "wav_end_sec": 26.32,
+      "duration_sec": 0.56,
+      "mean_rms": 0.03324
+    },
+    {
+      "wav_start_sec": 27.04,
+      "wav_end_sec": 27.76,
+      "duration_sec": 0.72,
+      "mean_rms": 0.05374
+    },
+    {
+      "wav_start_sec": 28.16,
+      "wav_end_sec": 30.08,
+      "duration_sec": 1.92,
+      "mean_rms": 0.03694
+    },
+    {
+      "wav_start_sec": 30.8,
+      "wav_end_sec": 33.6,
+      "duration_sec": 2.8,
+      "mean_rms": 0.04971
+    },
+    {
+      "wav_start_sec": 34.4,
+      "wav_end_sec": 36.72,
+      "duration_sec": 2.32,
+      "mean_rms": 0.04903
+    },
+    {
+      "wav_start_sec": 37.04,
+      "wav_end_sec": 38.88,
+      "duration_sec": 1.84,
+      "mean_rms": 0.04629
+    },
+    {
+      "wav_start_sec": 40.08,
+      "wav_end_sec": 40.32,
+      "duration_sec": 0.24,
+      "mean_rms": 0.01601
+    },
+    {
+      "wav_start_sec": 40.96,
+      "wav_end_sec": 42.64,
+      "duration_sec": 1.68,
+      "mean_rms": 0.06423
+    },
+    {
+      "wav_start_sec": 43.2,
+      "wav_end_sec": 45.68,
+      "duration_sec": 2.48,
+      "mean_rms": 0.04534
+    },
+    {
+      "wav_start_sec": 46.24,
+      "wav_end_sec": 50.32,
+      "duration_sec": 4.08,
+      "mean_rms": 0.06142
+    },
+    {
+      "wav_start_sec": 50.8,
+      "wav_end_sec": 51.04,
+      "duration_sec": 0.24,
+      "mean_rms": 0.02984
+    },
+    {
+      "wav_start_sec": 51.36,
+      "wav_end_sec": 51.92,
+      "duration_sec": 0.56,
+      "mean_rms": 0.08432
+    },
+    {
+      "wav_start_sec": 52.48,
+      "wav_end_sec": 53.52,
+      "duration_sec": 1.04,
+      "mean_rms": 0.06676
+    },
+    {
+      "wav_start_sec": 53.92,
+      "wav_end_sec": 54.32,
+      "duration_sec": 0.4,
+      "mean_rms": 0.16088
+    },
+    {
+      "wav_start_sec": 55.12,
+      "wav_end_sec": 55.6,
+      "duration_sec": 0.48,
+      "mean_rms": 0.05503
+    },
+    {
+      "wav_start_sec": 55.92,
+      "wav_end_sec": 58.0,
+      "duration_sec": 2.08,
+      "mean_rms": 0.07009
+    },
+    {
+      "wav_start_sec": 58.4,
+      "wav_end_sec": 62.64,
+      "duration_sec": 4.24,
+      "mean_rms": 0.06416
+    },
+    {
+      "wav_start_sec": 63.52,
+      "wav_end_sec": 64.56,
+      "duration_sec": 1.04,
+      "mean_rms": 0.02715
+    },
+    {
+      "wav_start_sec": 64.88,
+      "wav_end_sec": 65.12,
+      "duration_sec": 0.24,
+      "mean_rms": 0.09817
+    },
+    {
+      "wav_start_sec": 65.52,
+      "wav_end_sec": 66.32,
+      "duration_sec": 0.8,
+      "mean_rms": 0.06586
+    },
+    {
+      "wav_start_sec": 66.8,
+      "wav_end_sec": 69.04,
+      "duration_sec": 2.24,
+      "mean_rms": 0.1174
+    },
+    {
+      "wav_start_sec": 69.76,
+      "wav_end_sec": 70.32,
+      "duration_sec": 0.56,
+      "mean_rms": 0.02466
+    },
+    {
+      "wav_start_sec": 70.8,
+      "wav_end_sec": 72.4,
+      "duration_sec": 1.6,
+      "mean_rms": 0.05063
+    },
+    {
+      "wav_start_sec": 73.04,
+      "wav_end_sec": 76.96,
+      "duration_sec": 3.92,
+      "mean_rms": 0.07021
+    },
+    {
+      "wav_start_sec": 77.68,
+      "wav_end_sec": 79.52,
+      "duration_sec": 1.84,
+      "mean_rms": 0.07158
+    },
+    {
+      "wav_start_sec": 79.92,
+      "wav_end_sec": 80.64,
+      "duration_sec": 0.72,
+      "mean_rms": 0.06695
+    },
+    {
+      "wav_start_sec": 81.44,
+      "wav_end_sec": 82.16,
+      "duration_sec": 0.72,
+      "mean_rms": 0.03992
+    },
+    {
+      "wav_start_sec": 82.64,
+      "wav_end_sec": 83.52,
+      "duration_sec": 0.88,
+      "mean_rms": 0.07163
+    },
+    {
+      "wav_start_sec": 84.16,
+      "wav_end_sec": 85.6,
+      "duration_sec": 1.44,
+      "mean_rms": 0.06647
+    },
+    {
+      "wav_start_sec": 86.16,
+      "wav_end_sec": 86.8,
+      "duration_sec": 0.64,
+      "mean_rms": 0.0109
+    },
+    {
+      "wav_start_sec": 87.84,
+      "wav_end_sec": 88.16,
+      "duration_sec": 0.32,
+      "mean_rms": 0.12537
+    },
+    {
+      "wav_start_sec": 88.48,
+      "wav_end_sec": 89.6,
+      "duration_sec": 1.12,
+      "mean_rms": 0.05922
+    },
+    {
+      "wav_start_sec": 90.24,
+      "wav_end_sec": 91.2,
+      "duration_sec": 0.96,
+      "mean_rms": 0.07358
+    },
+    {
+      "wav_start_sec": 91.84,
+      "wav_end_sec": 93.28,
+      "duration_sec": 1.44,
+      "mean_rms": 0.09128
+    },
+    {
+      "wav_start_sec": 94.0,
+      "wav_end_sec": 95.12,
+      "duration_sec": 1.12,
+      "mean_rms": 0.11789
+    },
+    {
+      "wav_start_sec": 95.76,
+      "wav_end_sec": 97.28,
+      "duration_sec": 1.52,
+      "mean_rms": 0.1141
+    },
+    {
+      "wav_start_sec": 97.6,
+      "wav_end_sec": 100.56,
+      "duration_sec": 2.96,
+      "mean_rms": 0.10371
+    },
+    {
+      "wav_start_sec": 101.28,
+      "wav_end_sec": 101.52,
+      "duration_sec": 0.24,
+      "mean_rms": 0.03586
+    },
+    {
+      "wav_start_sec": 102.32,
+      "wav_end_sec": 102.72,
+      "duration_sec": 0.4,
+      "mean_rms": 0.143
+    },
+    {
+      "wav_start_sec": 103.04,
+      "wav_end_sec": 104.48,
+      "duration_sec": 1.44,
+      "mean_rms": 0.12494
+    },
+    {
+      "wav_start_sec": 105.04,
+      "wav_end_sec": 108.24,
+      "duration_sec": 3.2,
+      "mean_rms": 0.09584
+    },
+    {
+      "wav_start_sec": 108.64,
+      "wav_end_sec": 111.76,
+      "duration_sec": 3.12,
+      "mean_rms": 0.0854
+    },
+    {
+      "wav_start_sec": 114.32,
+      "wav_end_sec": 115.28,
+      "duration_sec": 0.96,
+      "mean_rms": 0.04679
+    },
+    {
+      "wav_start_sec": 116.0,
+      "wav_end_sec": 117.76,
+      "duration_sec": 1.76,
+      "mean_rms": 0.05269
+    },
+    {
+      "wav_start_sec": 118.48,
+      "wav_end_sec": 119.36,
+      "duration_sec": 0.88,
+      "mean_rms": 0.10421
+    },
+    {
+      "wav_start_sec": 120.0,
+      "wav_end_sec": 123.52,
+      "duration_sec": 3.52,
+      "mean_rms": 0.07282
+    },
+    {
+      "wav_start_sec": 124.08,
+      "wav_end_sec": 124.4,
+      "duration_sec": 0.32,
+      "mean_rms": 0.0895
+    },
+    {
+      "wav_start_sec": 124.88,
+      "wav_end_sec": 127.28,
+      "duration_sec": 2.4,
+      "mean_rms": 0.08659
+    },
+    {
+      "wav_start_sec": 128.72,
+      "wav_end_sec": 129.28,
+      "duration_sec": 0.56,
+      "mean_rms": 0.02492
+    },
+    {
+      "wav_start_sec": 129.92,
+      "wav_end_sec": 131.04,
+      "duration_sec": 1.12,
+      "mean_rms": 0.0335
+    },
+    {
+      "wav_start_sec": 132.0,
+      "wav_end_sec": 134.0,
+      "duration_sec": 2.0,
+      "mean_rms": 0.06543
+    },
+    {
+      "wav_start_sec": 136.56,
+      "wav_end_sec": 139.52,
+      "duration_sec": 2.96,
+      "mean_rms": 0.03988
+    },
+    {
+      "wav_start_sec": 140.32,
+      "wav_end_sec": 142.24,
+      "duration_sec": 1.92,
+      "mean_rms": 0.06133
+    }
+  ]
+}

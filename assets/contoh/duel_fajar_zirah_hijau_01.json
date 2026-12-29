@@ -1,0 +1,172 @@
+{
+  "id": "duel_fajar_zirah_hijau_01",
+  "mode": "popup_3d",
+  "aspect_ratio": "9:16",
+  "page_anchor": "page_surface_z0",
+  "fighters": {
+    "fighter_a": {
+      "role": "Penguasa Zirah Hijau",
+      "palette": [
+        "steel_grey",
+        "emerald_green",
+        "gold_trim"
+      ],
+      "gear": "masked_steel_armor_and_draped_green_cloth",
+      "ground_lock": true
+    },
+    "fighter_b": {
+      "role": "Penjaga Tangan Besi",
+      "palette": [
+        "iron_charcoal",
+        "cobalt_blue_aura"
+      ],
+      "gear": "masked_guard_giant_iron_gauntlets",
+      "ground_lock": true
+    }
+  },
+  "fallback_policy": {
+    "disabled_actions": [
+      "punch_melee",
+      "ragdoll_knockdown",
+      "complex_magic"
+    ],
+    "active_fallback": [
+      "sprint_dash",
+      "lightning_flash",
+      "hard_cut",
+      "micro_shake"
+    ]
+  },
+  "scenes": [
+    {
+      "shot": 1,
+      "t_start": 0.0,
+      "t_end": 7.5,
+      "speaker": "Narator",
+      "vo_clean": "Bayangkan benturan di atas halaman buku: penjaga bertopeng tangan besi dari fajar melawan penguasa zirah baja berkain hijau.",
+      "camera": {
+        "type": "page_orbit_in",
+        "cut_next": "hard_cut"
+      },
+      "bgm": {
+        "mood": "epic_percussion_low",
+        "volume_db": -20,
+        "duck_under_vo": true
+      },
+      "sfx": [
+        {
+          "at": 0.1,
+          "jenis": "balik_halaman",
+          "db": -9
+        }
+      ]
+    },
+    {
+      "shot": 2,
+      "t_start": 7.5,
+      "t_end": 16.0,
+      "speaker": "Penguasa Zirah Hijau",
+      "vo_clean": "Kau menyebut tangan besi itu kehormatan. Di hadapan zirah dan kain hijau ini, amukanmu hanya suara bising.",
+      "camera": {
+        "type": "close_snap",
+        "cut_next": "hard_cut"
+      },
+      "bgm": {
+        "mood": "epic_percussion_low",
+        "volume_db": -20,
+        "duck_under_vo": true
+      },
+      "sfx": [
+        {
+          "at": 8.0,
+          "jenis": "lipat_karton",
+          "db": -10
+        }
+      ]
+    },
+    {
+      "shot": 3,
+      "t_start": 16.0,
+      "t_end": 24.5,
+      "speaker": "Penjaga Tangan Besi",
+      "vo_clean": "Semakin lama kau berpidato, semakin berat beban di kepalanku. Setiap detik membuat hantaman berikutnya pasti.",
+      "camera": {
+        "type": "tracking_side",
+        "cut_next": "hard_cut"
+      },
+      "bgm": {
+        "mood": "epic_percussion_low",
+        "volume_db": -20,
+        "duck_under_vo": true
+      },
+      "sfx": [
+        {
+          "at": 16.4,
+          "jenis": "whoosh_dash",
+          "db": -8
+        }
+      ]
+    },
+    {
+      "shot": 4,
+      "t_start": 24.5,
+      "t_end": 34.0,
+      "speaker": "Narator",
+      "vo_clean": "Badai energi mengguncang kastil besi, namun aura biru pekat menembus kilatan tanpa goyah.",
+      "camera": {
+        "type": "hard_cut_burst",
+        "shake_px": 8,
+        "cut_next": "hard_cut"
+      },
+      "fx": [
+        "lightning_flash_white",
+        "wind_streak"
+      ],
+      "bgm": {
+        "mood": "epic_percussion_low",
+        "volume_db": -19,
+        "duck_under_vo": true
+      },
+      "sfx": [
+        {
+          "at": 25.0,
+          "jenis": "petir_kilat",
+          "db": -4
+        },
+        {
+          "at": 28.5,
+          "jenis": "benturan_berat",
+          "db": -5
+        }
+      ]
+    },
+    {
+      "shot": 5,
+      "t_start": 34.0,
+      "t_end": 44.0,
+      "speaker": "Penguasa Zirah Hijau & Penjaga Tangan Besi",
+      "vo_clean": "Perisaimu kehabisan waktu. Kubah retak, zirah tumbang, dan arena kembali hening.",
+      "camera": {
+        "type": "wide_reframe",
+        "shake_decay": true
+      },
+      "bgm": {
+        "mood": "epic_percussion_low",
+        "volume_db": -21,
+        "duck_under_vo": true
+      },
+      "sfx": [
+        {
+          "at": 36.2,
+          "jenis": "petir_kilat",
+          "db": -5
+        },
+        {
+          "at": 38.0,
+          "jenis": "benturan_berat",
+          "db": -4
+        }
+      ]
+    }
+  ]
+}

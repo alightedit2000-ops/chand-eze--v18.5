@@ -1,0 +1,51 @@
+{
+  "judul": "Kisah Senja",
+  "rasio": "9:16",
+  "mode": "popup_3d",
+  "scene": [
+    {
+      "id": 1,
+      "duration_sec": 5.5,
+      "aspect_ratio": "9:16",
+      "narration_mode": "script",
+      "narration_text": "Lampu taman menyala satu per satu saat angin sore mulai reda.",
+      "layers": [
+        "book_cover_and_spine",
+        "paper_surface",
+        "popup_props",
+        "character_rig",
+        "ambient_particles"
+      ],
+      "motion_curves": {
+        "karton": "ease-out + overshoot",
+        "kamera": "cubic-bezier(0.22,1,0.36,1)"
+      },
+      "camera": {
+        "type": "orbit_push",
+        "from": [
+          0.0,
+          -1.8,
+          2.6
+        ],
+        "to": [
+          0.35,
+          -1.1,
+          1.9
+        ]
+      },
+      "bgm": "kotak_musik",
+      "sfx": [
+        {
+          "at": 0.0,
+          "jenis": "balik_halaman",
+          "db": -9
+        },
+        {
+          "at": 0.7,
+          "jenis": "lipat_karton",
+          "db": -10
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "hair_identity": {
+    "locked": true,
+    "system": "advanced_human_hair",
+    "character_id": "dimas",
+    "style": "short",
+    "texture_type": "2B",
+    "seed": 184201,
+    "strand_count": 7000,
+    "density": "very_dense",
+    "color": "#241812",
+    "coverage_angle": 2.12,
+    "strand_radius": 0.00165
+  }
+}

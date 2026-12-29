@@ -1,0 +1,42 @@
+{
+  "judul": "Judul adegan",
+  "engine_version": "v5",
+  "fps": 60,
+  "audio_mode": "external_ai_studio_sync",
+  "subtitle_safe_bottom_px": 240,
+  "collision_policy": "preserve_source_policy",
+  "ground_lock": true,
+  "foot_lock": true,
+  "fade_out": {
+    "enabled": true,
+    "duration_sec": 0.5
+  },
+  "character_costume_lock": {},
+  "adegan": [
+    {
+      "start": 0.0,
+      "durasi": 5.0,
+      "lokasi": "lokasi sesuai naskah",
+      "aktor": [],
+      "dialog": [
+        {
+          "nama": "Nama Speaker",
+          "teks": "Teks sumber dipertahankan persis",
+          "mulai": 0.2,
+          "selesai": 4.8,
+          "mulai_sec": 0.2,
+          "selesai_sec": 4.8,
+          "durasi_est_sec": 4.6,
+          "timing_source": "estimated_from_text",
+          "bicara": true,
+          "lip_sync": true,
+          "viseme_seq": []
+        }
+      ],
+      "bgm": {
+        "duck_under_vo": true
+      },
+      "sfx": []
+    }
+  ]
+}
